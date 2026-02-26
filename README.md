@@ -69,8 +69,3 @@ Power pellets trigger:
 - **HTML5 Canvas** – rendering & animations  
 - **CSS3** – neon UI & layout  
 - **JavaScript (ES6)** – game logic & AI  
-- **Web Audio API** – sound effects  
-
----
-
-## 📂 Project Structure
